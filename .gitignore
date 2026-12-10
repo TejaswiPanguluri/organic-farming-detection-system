@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset
+datasets/
+
+# Trained models
+models/*.keras
+models/*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+.env

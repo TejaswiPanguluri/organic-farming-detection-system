@@ -72,7 +72,7 @@ organic-farming-detection-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/organic-farming-detection-system.git
+git clone https://github.com/TejaswiPanguluri/organic-farming-detection-system.git
 ```
 
 ### 2. Navigate to the Project Directory
